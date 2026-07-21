@@ -1,0 +1,57 @@
+/* En-tête */
+#header-principal{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: #1f4e79;
+    margin: 30px;
+    padding: 0px;
+}
+
+/* Logo  slogan */
+#logo-slogan{
+    align-items: center;
+    gap: 10px;
+    flex: 0.5;
+    display:grid ;
+}
+
+#logo-slogan img{
+    width: 60px;
+    height: 60px;
+}
+
+/* Menu au centre */
+.menu{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.menu ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu ul a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Contact à droite */
+#bouton-contact{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+#bouton-contact a{
+    text-decoration: none;
+    color: white;
+    background-color: #ff9800;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
